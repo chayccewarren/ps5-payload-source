@@ -1,0 +1,44 @@
+{
+  "name": "My PS5 Payloads",
+  "payloads": [
+    {
+      "id": "elkerninostuff",
+      "name": "ElKerninoStuff (kstuff-ng 14.xx)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "description": "Kernel and shell patches for FPKG and FSELF support. For retail PS5 firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42 only.",
+      "version": "0.1.9",
+      "last_update": "2026-12-30",
+      "category": "System",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "description": "Automatic game mounter and library manager with a web interface. Load kstuff first. Beta: back up saves before use.",
+      "version": "1.7beta13b",
+      "last_update": "2026-12-23",
+      "category": "Games",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/ShadowMountPlus"
+    },
+    {
+      "id": "map-by-tzc",
+      "name": "map by tzc (GTA VI mod menu)",
+      "filename": "map_1442_v2.elf",
+      "url": "https://github.com/re4re43/map/releases/download/105/map_1442_v2.elf",
+      "description": "Story mode mod menu for PPSA38500 v03 and PPSA01547 v03. Send before starting the game. Open with R3 + D-pad Left. Beta for firmware 14.42, with PS5 Pro support.",
+      "version": "1.0.5",
+      "last_update": "2026-12-26",
+      "category": "Game Mods",
+      "checksum": "f2a6de946dabb2ff4e017004f2683aae0aa67cdcca8010046062aba16daa9f66",
+      "author": "tzc, u1gdef",
+      "source": "https://github.com/re4re43/map"
+    }
+  ]
+}
