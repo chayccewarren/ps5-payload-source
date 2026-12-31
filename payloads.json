@@ -39,6 +39,19 @@
       "checksum": "f2a6de946dabb2ff4e017004f2683aae0aa67cdcca8010046062aba16daa9f66",
       "author": "tzc, u1gdef",
       "source": "https://github.com/re4re43/map"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader (eymenhuda's fork)",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "description": "Installs an offline jailbreak autoloader app on the home screen. For firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42 only. Run once, then reboot and open the app.",
+      "version": "1.0.7",
+      "last_update": "2026-12-27",
+      "category": "System",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "author": "eymenhuda",
+      "source": "https://github.com/eymenhuda/elnino-autoloader"
     }
   ]
 }
